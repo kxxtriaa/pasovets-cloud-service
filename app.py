@@ -80,7 +80,6 @@ HTML_TEMPLATE = """<!DOCTYPE html>
     <div class="card">
         <span class="badge">● Web Service Online (Render PaaS)</span>
         <h1>Облачный сервис мониторинга узла</h1>
-        <p><strong>Дисциплина:</strong> Технологии грид и облачных вычислений (ЛР № 1)</p>
         <p><strong>Выполнила:</strong> Пасовец Виктория Владимировна, гр. 362201</p>
         <p><strong>Факультет / кафедра:</strong> ФИБ, кафедра ИКТ БГУИР</p>
         <div class="meta">
